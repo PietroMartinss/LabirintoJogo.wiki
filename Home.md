@@ -1,6 +1,6 @@
 # Home
 
-Este projeto consiste no desenvolvimento de um jogo inspirado no filme **Labirinto: A magia do tempo (1981)**.
+Este projeto consiste no desenvolvimento de um jogo inspirado no filme **Labirinto: A magia do tempo (1986)**.
 
 A proposta é recriar um momento da história em que Sarah precisa atravessar um labirinto para encontrar seu irmão. O jogador deve explorar os esgotos, encontrar o caminho correto e escapar do **Limpador**, que persegue a personagem durante o percurso.
 
